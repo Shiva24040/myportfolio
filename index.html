@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html >
+<head>
+
+<title>Shiva Nani Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#1e3c72,#2a5298);
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:30px;
+    background: rgba(0,0,0,0.4);
+}
+
+header h1{
+    font-size:40px;
+    color:#00ffcc;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin:20px;
+}
+
+nav a{
+    text-decoration:none;
+}
+
+nav button{
+    padding:10px 20px;
+    border:none;
+    border-radius:20px;
+    background:#ffcc00;
+    color:black;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+nav button:hover{
+    background:#00ffcc;
+    transform:scale(1.1);
+}
+
+.section{
+    margin:30px;
+    padding:20px;
+    border-radius:15px;
+    background: rgba(255,255,255,0.1);
+    box-shadow:0 0 10px rgba(0,0,0,0.5);
+}
+
+.section h2{
+    margin-bottom:15px;
+    color:#ffcc00;
+}
+
+.skills ul{
+    list-style:none;
+}
+
+.skills li{
+    background:#00ffcc;
+    color:black;
+    margin:10px 0;
+    padding:10px;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+input, textarea{
+    padding:10px;
+    border-radius:10px;
+    border:none;
+}
+
+button.submit{
+    background:#ffcc00;
+    border:none;
+    padding:10px;
+    border-radius:10px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+button.submit:hover{
+    background:#00ffcc;
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background: rgba(0,0,0,0.4);
+    margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>G SHIVA NANI</h1>
+    <p>Diploma CSE Student at TRR college of technology| Aspiring software engineering </p>
+</header>
+
+<nav>
+    <a href="#about"><button>ABOUT</button></a>
+    <a href="#skills"><button>SKILLS</button></a>
+    <a href="#projects"><button>PROJECTS</button></a>
+    <a href="#contact"><button>CONTACT</button></a>
+</nav>
+
+<div class="section" id="about">
+    <h2>About Me</h2>
+    <p>I am G. Shiva Nani, a Diploma 1st year student in <mark>Computer Science Engineering</mark> at TRR college of technology.</p>
+    <p>I have learned the basics of <mark>C programming</mark>, and now I am improving my skills in it.</p>
+    <p>I have learned <mark>HTML,CSS,JavaScript,PHP</mark>></p>
+    <p>Aspiring Software Engineer,build real-world projects and My goal is to achieve financial stability so I can support my family effectively..</p>
+    <p>Iam ready to learn something that can generate my income</p>
+</div>
+
+<div class="section skills" id="skills">
+    <h2>My Skills</h2>
+    <ul>
+        <li>c programming (basics)</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript (Basic)</li>
+        <li>php</li>
+    </ul>
+</div>
+
+<div class="section" id="projects">
+    <h2>Projects</h2>
+    <p>1. Basic Portfolio Website</p>
+    <p>2. Coming Soon: More Projects</p>
+</div>
+
+<div class="section" id="contact">
+    <h2>Contact Me</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message"></textarea>
+        <button class="submit">Submit</button>
+    </form>
+</div>
+
+<footer>
+    <p>© 2026 Shiva Nani Portfolio</p>
+</footer>
+
+</body>
+</html>
